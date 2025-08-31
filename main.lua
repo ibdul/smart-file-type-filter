@@ -1,4 +1,4 @@
---- @since 25.85.31
+--- @since 25.5.31
 
 local yazi = ya
 local plugin_name = "Smart File Type Filter"
