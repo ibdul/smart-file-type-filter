@@ -47,6 +47,9 @@ local type_aliases = {
 	-- Image aliases
 	photo = "image",
 	picture = "image",
+
+	-- Document aliases
+	text = "document",
 }
 
 -- This function will parse the input string for flags
