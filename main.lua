@@ -65,6 +65,7 @@ local M = {}
 
 M.entry = function()
 	local input = prompt()
+	yazi.emit("escape", { filter = true })
 
 	while true do
 		local value, event = input:recv()
@@ -86,17 +87,6 @@ M.entry = function()
 		end
 
 		yazi.emit("filter_do", { value, smart = true })
-
-		local h = hovered()
-		if h.unique and h.is_dir then
-			yazi.emit("escape", { filter = true })
-			yazi.emit("enter", {})
-			input = prompt()
-		elseif event == 1 then
-			yazi.emit("escape", { filter = true })
-			yazi.emit(h.is_dir and "enter" or "open", { h.url })
-			break
-		end
 	end
 end
 
